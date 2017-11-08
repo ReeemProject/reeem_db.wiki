@@ -1,10 +1,33 @@
 # REEEM Database
 
+## Database setup
+
+The database setup contains all (SQL) scripts to create the REEEM **database structure**. It is highly oriented on the OEP structure in order to assure compatibility between these databases.
+The database setup comprises:
+* Schema creation
+* User management
+* Scenario log
+* Utilities and maintenance
+
+
 ## Database adapters
 
-Database adapters are python scripts that read in data from a file and write it to a database table.
+Database adapters are (python) scripts that read in data from a file and write it to a database table.
 
 ### [reeem.io](https://github.com/ReeemProject/reeem_db/blob/master/database_adapter/reeem_io.py)
 
-The reeem.io script is needed for each adapter. It contains a method to establish a **database connection** to the reeem PostgreSQL database. In addition it contains a **python logging** function and a special database **scenario log** function.
+The reeem.io script is needed for each adapter. It contains a method to establish a **database connection** to the REEEM PostgreSQL database. In addition it contains a **python logging** function and a special database **scenario log** function.
 
+### [data adapters](https://github.com/ReeemProject/reeem_db/tree/master/database_adapter)
+
+Each REEEM modelling team has a customized **data adapter**. The adapter does not effect the data itself but is used an importer or exporter between the (online) database and a (local) file. There is a [main issue](https://github.com/ReeemProject/reeem_db/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) for each modelling team (with green flag `help wanted`).
+
+* [Database Adapter - TIMES PanEU #4](https://github.com/ReeemProject/reeem_db/issues/4)
+* [Database Adapter - EMC2 and EcoSense #7](https://github.com/ReeemProject/reeem_db/issues/7)
+* [Database Adapter - EnergyPRO #8](https://github.com/ReeemProject/reeem_db/issues/8)
+* [Database Adapter - LEcA #9](https://github.com/ReeemProject/reeem_db/issues/9)
+* [Database Adapter - T1 Survey](https://github.com/ReeemProject/reeem_db/issues/10)
+* [Database Adapter - MESSAGE #11](https://github.com/ReeemProject/reeem_db/issues/11)
+* [Database Adapter - NEWAGE #12](https://github.com/ReeemProject/reeem_db/issues/12)
+* [Database Adapter - OSeMOSYS PanEU #13](https://github.com/ReeemProject/reeem_db/issues/13)
+* [Database Adapter - PLEXOS #14](https://github.com/ReeemProject/reeem_db/issues/14)
