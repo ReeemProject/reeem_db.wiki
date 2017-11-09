@@ -36,10 +36,11 @@ Each REEEM modelling team has a customized **data adapter**. The adapter does no
 
 The database adapters are using relative file paths. In order to assure a successful run on different machines the folder structure has to be followed!
 1. Clone the **reeem_db** repository -> [HELP](https://help.github.com/articles/cloning-a-repository/)
-1. Make a copy of the **Model_Data** folder and insert into folder **database_adapter** -> see #15
-1. Do not add data to git!
+1. Make a copy of the **Model_Data** folder and insert into folder **database_adapter** -> see [#15](https://github.com/ReeemProject/reeem_db/issues/15)
 1. Execute adapter from repository
+
+Warning: Do not add data to git!
 
 ### Folder structure
 
-
+![folder structure](https://user-images.githubusercontent.com/14353512/32606398-7c436978-c555-11e7-8130-3e07e3d8a5a5.png)
