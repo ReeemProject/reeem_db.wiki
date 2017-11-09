@@ -31,3 +31,15 @@ Each REEEM modelling team has a customized **data adapter**. The adapter does no
 * [Database Adapter - NEWAGE #12](https://github.com/ReeemProject/reeem_db/issues/12)
 * [Database Adapter - OSeMOSYS PanEU #13](https://github.com/ReeemProject/reeem_db/issues/13)
 * [Database Adapter - PLEXOS #14](https://github.com/ReeemProject/reeem_db/issues/14)
+
+## Data
+
+The database adapters are using relative file paths. In order to assure a successful run on different machines the folder structure has to be followed!
+1. Clone the **reeem_db** repository -> [HELP](https://help.github.com/articles/cloning-a-repository/)
+1. Make a copy of the **Model_Data** folder and insert into folder **database_adapter** -> see #15
+1. Do not add data to git!
+1. Execute adapter from repository
+
+### Folder structure
+
+
