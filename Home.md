@@ -43,4 +43,4 @@ Warning: Do not add data to git!
 
 ### Folder structure
 
-![folder structure](https://user-images.githubusercontent.com/14353512/32606398-7c436978-c555-11e7-8130-3e07e3d8a5a5.png)
+![folder structure](https://user-images.githubusercontent.com/14353512/32663625-f38fa832-c62e-11e7-9560-18c091097289.png)
