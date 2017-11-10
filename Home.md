@@ -41,6 +41,6 @@ The database adapters are using relative file paths. In order to assure a succes
 
 Warning: Do not add data to git!
 
-### Folder structure
+### Folder structure [#15](https://github.com/ReeemProject/reeem_db/issues/15)
 
 ![folder structure](https://user-images.githubusercontent.com/14353512/32663625-f38fa832-c62e-11e7-9560-18c091097289.png)
