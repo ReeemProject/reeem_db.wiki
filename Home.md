@@ -44,6 +44,7 @@ The naming of the data files MUST follow the following convention:
 * Follow with **INPUT/OUTPUT**
 * End with **.TYPE** (.xlsx)
 * Keep the filename! For all pathways! The pathway is determined by the folder structure!
+* If a file has several sheets (Excel), the structure must be identical for each sheet!
 
 Example: _**REEEM_MODEL_X_INPUT.xslx**_
 
