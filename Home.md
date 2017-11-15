@@ -53,17 +53,17 @@ Example: _**REEEM_MODEL_X_INPUT.xslx**_
 
 Each data set (table) needs at least these columns [datatype]:
 
-* **NID** - A unique id [integer]
-* **Region** - Country code (iso_2) [text]
-* **Schema** - Database schema (supply, demand, economy, ...) [text]
-* **Field** - Quite flexible I (Power, Heat, Mobility, Demands, ...) [text]
-* **Category** - Quite flexible II (Technology, ...) [text]
-* **Year** - YYYY [integer]
-* **Indicator** - Parameter name [text]
-* **Value** - number [double precision]
-* **Unit** - unit abbreviation [text]
-* **Aggregation** - Single or sum (for a category) [boolean]
-* **Source** - Where does the value come from [text]
+* **nid** - A unique id [integer]
+* **region** - Country code (iso_2) [text]
+* **schema** - Database schema (supply, demand, economy, ...) [text]
+* **field** - Quite flexible I (Power, Heat, Mobility, Demands, ...) [text]
+* **category** - Quite flexible II (Technology, ...) [text]
+* **year** - YYYY [integer]
+* **indicator** - Parameter name [text]
+* **value** - number [double precision]
+* **unit** - unit abbreviation [text]
+* **aggregation** - Single or sum (for a category) [boolean]
+* **source** - Where does the value come from [text]
 
 In addition there are some fields added automatically:
 
