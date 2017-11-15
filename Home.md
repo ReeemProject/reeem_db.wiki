@@ -49,6 +49,30 @@ The naming of the data files MUST follow the following convention:
 
 Example: _**REEEM_MODEL_X_INPUT.xslx**_
 
+### Data structure [#5](https://github.com/ReeemProject/reeem_db/issues/5)
+
+Each data set (table) needs at least these columns [datatype]:
+
+* **NID** - A unique id [integer]
+* **Region** - Country code (iso_2) [text]
+* **Schema** - Database schema (supply, demand, economy, ...) [text]
+* **Field** - Quite flexible I (Power, Heat, Mobility, Demands, ...) [text]
+* **Category** - Quite flexible II (Technology, ...) [text]
+* **Year** - YYYY [integer]
+* **Indicator** - Parameter name [text]
+* **Value** - number [double precision]
+* **Unit** - unit abbreviation [text]
+* **Aggregation** - Single or sum (for a category) [boolean]
+* **Source** - Where does the value come from [text]
+
+In addition there are some fields added automatically:
+
+- id (unique table id) [serial]
+- Pathway (From folder structure) [text]
+- Version (From TIMES Version) [text]
+- Updated (now()) [timestamp]
+
+
 ### Paths
 
 The database adapters are using relative file paths. In order to assure a successful run on different machines the folder structure has to be followed!
