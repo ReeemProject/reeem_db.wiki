@@ -53,7 +53,7 @@ Example: _**REEEM_MODEL_X_INPUT.xslx**_
 
 Each data set (table) needs at least these columns [datatype]:
 
-* **nid** - A unique id [integer]
+* **nid** - A unique id per sheet or file [integer]
 * **region** - Country code (iso_2) [text]
 * **schema** - Database schema (supply, demand, economy, ...) [text]
 * **field** - Quite flexible I (Power, Heat, Mobility, Demands, ...) [text]
