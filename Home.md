@@ -42,6 +42,24 @@ The naming of the data files must follow the convention:
 
 Example: _**2018-01-16_BASE_TimesPanEU_FrameworkV2_DataV1_Input.xslx**_
 
+**[Date]** 
+YYYY-MM-DD. (ISO 8601) Use the hyphen (-) to separate years, months and days.
+
+**[PATHWAY]**
+Name of the pathway. As of now (document to be kept updated)
+
+**[MODEL]**
+Name of the model/tool.
+
+**[FRAMEWORK]**
+FrameworkVn. It refers to the improved modelling frameworks.
+
+**[VERSION]**
+DataVn. Necessary since the pathway, the model and the framework may be the same, but some inputs may have been tweaked/corrected. 
+
+**[I/O]**
+Input or Output.
+
 ### Data structure [#5](https://github.com/ReeemProject/reeem_db/issues/5)
 
 Each data set (table) needs at least these columns [datatype]:
