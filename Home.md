@@ -36,18 +36,11 @@ Each REEEM modelling team has a customized **data adapter**. The adapter does no
 
 ### File names
 
-The naming of the data files MUST follow the following convention:
+The naming of the data files must follow the convention:
 
-* Don't use spaces! Use underscores!
-* Start with **REEEM_**
-* Follow with **MODEL_**
-* Follow with **INPUT/OUTPUT**
-* End with **.TYPE** (.xlsx)
-* Keep the filename! For all pathways! The pathway is determined by the folder structure!
-* If a file has several sheets (Excel), the structure must be identical for each sheet!
-* Don't (never!) merge cells!
+**[Date]_[PATHWAY]_[MODEL]_[FRAMEWORK]_[VERSION]_[I/O]** 
 
-Example: _**REEEM_MODEL_X_INPUT.xslx**_
+Example: _**2018-01-16_BASE_TimesPanEU_FrameworkV2_DataV1_Input.xslx**_
 
 ### Data structure [#5](https://github.com/ReeemProject/reeem_db/issues/5)
 
