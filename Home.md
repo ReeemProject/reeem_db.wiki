@@ -6,7 +6,7 @@ The database setup contains all (SQL) scripts to create the REEEM **database str
 The database setup comprises:
 * [[Schema Setup]]
 * [[User Management]]
-* Scenario log
+* [[Scenario Log]]
 * Utilities and maintenance
 
 
