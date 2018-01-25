@@ -16,3 +16,7 @@ model_draft | modelling sandbox, temporary tables. examples: modelling raw data
 reference | sources, literature
 scenario | scenario data 
 game | reeem learning simulation
+
+# Code
+
+[reeem_setup_schema.sql](https://github.com/ReeemProject/reeem_db/blob/master/database_setup/utilities/reeem_setup_schema.sql)
