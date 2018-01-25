@@ -11,8 +11,8 @@ energy_demand | consumption and use of energy. examples: peak loads, load curves
 energy_grid | energy transmission infrastructure. examples: power lines, substation, pipelines
 energy_supply | conversion (generation) of energy. examples: power stations, renewables
 environment | environmental resources, protection and conservation. examples: environmental pollution, waste storage and treatment, environmental impact assessment, monitoring environmental risk, nature reserves, landscape
+society | characteristics of society and cultures. examples: settlements, anthropology, archaeology, education, traditional beliefs, manners and customs, demographic data, recreational areas and activities, social impact assessments, crime and justice, census information
 model_draft | modelling sandbox, temporary tables. examples: modelling raw data
 reference | sources, literature
 scenario | scenario data 
-society | characteristics of society and cultures. examples: settlements, anthropology, archaeology, education, traditional beliefs, manners and customs, demographic data, recreational areas and activities, social impact assessments, crime and justice, census information
 game | reeem learning simulation
