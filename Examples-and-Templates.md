@@ -1,6 +1,6 @@
 # Examples
 
-[model_draft.test_table](https://github.com/ReeemProject/reeem_db/blob/master/database_setup/utilities/reeem_example_table.sql)
+[model_draft.test_table](database_setup/utilities/reeem_test_table.sql)
 
 **Includes:**
 * test table
