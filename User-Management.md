@@ -8,7 +8,7 @@ reeem_admin | Read, write and user management
 
 # Code
 
-[reeem_setup_user_managment.sql](https://github.com/ReeemProject/reeem_db/blob/master/database_setup/utilities/reeem_setup_user_managment.sql)
+[reeem_setup_schema.sql](https://github.com/ReeemProject/reeem_db/blob/master/database_setup/utilities/reeem_setup_schema.sql)
 
 # REEEM user management
 
