@@ -4,7 +4,7 @@
 
 The database setup contains all (SQL) scripts to create the REEEM **database structure**. It is highly oriented on the OEP structure in order to assure compatibility between these databases.
 The database setup comprises:
-* Schema creation
+* [[Schema Setup]]
 * [[User Management]]
 * Scenario log
 * Utilities and maintenance
