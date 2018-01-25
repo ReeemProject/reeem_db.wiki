@@ -12,6 +12,7 @@
 
 # Templates
 
+[model_draft.model_data_template](https://github.com/ReeemProject/reeem_db/blob/master/database_setup/reeem_model_data_template.sql)
 
 **Includes:**
 * table description
