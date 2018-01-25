@@ -7,7 +7,7 @@ The database setup comprises:
 * [[Schema Setup]]
 * [[User Management]]
 * [[Scenario Log]]
-* Utilities and maintenance
+* [[Examples and Templates]]
 
 
 ## Database adapters
