@@ -38,7 +38,7 @@ Each REEEM modelling team has a customized **data adapter**. The adapter does no
 
 The naming of the data files must follow the convention:
 
-**[Date]_[PATHWAY]_[MODEL]_[FRAMEWORK]_[VERSION]_[I/O]** 
+**[Date]\_[PATHWAY]\_[MODEL]\_[FRAMEWORK]\_[VERSION]_[I/O]** 
 
 Example: _**2018-01-16_BASE_TimesPanEU_FrameworkV2_DataV1_Input.xslx**_
 
