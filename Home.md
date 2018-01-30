@@ -95,4 +95,4 @@ Warning: Do not add data to git!
 
 ### Folder structure [#15](https://github.com/ReeemProject/reeem_db/issues/15)
 
-![reeem_folder_structure](https://user-images.githubusercontent.com/14353512/32664135-a2e0b9c4-c630-11e7-8758-05b47eb2c030.png)
+![reeem_folder_structure](https://user-images.githubusercontent.com/14353512/35566590-373ef95c-05c2-11e8-91d8-08e46b22f255.png)
