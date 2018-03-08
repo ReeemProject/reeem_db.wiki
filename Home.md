@@ -96,3 +96,8 @@ Warning: Do not add data to git!
 ### Folder structure [#15](https://github.com/ReeemProject/reeem_db/issues/15)
 
 ![reeem_folder_structure](https://user-images.githubusercontent.com/14353512/35566590-373ef95c-05c2-11e8-91d8-08e46b22f255.png)
+
+## Database views
+
+The data can be selected and filtered using views. These views are written in SQL and are executed in the database.
+As additional service, the RLI has gathered visualisation scripts in jupyter notebooks.
