@@ -102,7 +102,10 @@ Warning: Do not add data to git!
 The data can be selected and filtered using views. These views are written in SQL and are executed in the database.
 As additional service, the RLI has gathered visualisation scripts in jupyter notebooks.
 
-
 `open cmd` <br>
 `cd ...\reeem_db\database_views\reeem_jupyter\` <br>
 `conda env create -f requirement_reeem_vis.yml` <br>
+
+* 1: One indicator for one region in one pathway over time (LinePlot)
+* 2: One indicator for one region in different pathways over time (LinePlot)
+* 3: One indicator for all regions in one pathway over time (LinePlot, StapelPlot)
