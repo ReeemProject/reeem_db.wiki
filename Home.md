@@ -106,7 +106,7 @@ As additional service, the RLI has gathered visualisation scripts in jupyter not
 
 `open cmd` <br>
 `cd ...\reeem_db\database_views\reeem_jupyter\` <br>
-`conda env create -f requirement_reeem_vis.yml` <br>
+`conda env create -f requirement_reeem-vis.yml` <br>
 
 ### Run Jupyter Notebooks
 
