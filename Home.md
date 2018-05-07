@@ -118,3 +118,5 @@ As additional service, the RLI has gathered visualisation scripts in jupyter not
 * 1: One indicator for one region in one pathway over time (LinePlot)
 * 2: One indicator for one region in different pathways over time (LinePlot)
 * 3: One indicator for all regions in one pathway over time (LinePlot, StapelPlot)
+
+to execute the code in the notepads you have to push enter+shift
