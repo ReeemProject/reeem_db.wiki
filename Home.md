@@ -112,6 +112,7 @@ As additional service, the RLI has gathered visualisation scripts in jupyter not
 
 `open cmd` <br>
 `cd ...\reeem_db\database_views\reeem_jupyter\` <br>
+`activate reeem-vis` <br>
 `jupyter notebook` <br>
 
 
