@@ -97,10 +97,10 @@ Warning: Do not add data to git!
 
 ![reeem_folder_structure](https://user-images.githubusercontent.com/14353512/35566590-373ef95c-05c2-11e8-91d8-08e46b22f255.png)
 
-## Database views [#29](https://github.com/ReeemProject/reeem_db/issues/29)
+## Database views [#29](https://github.com/ReeemProject/reeem_db/issues/29) with jupyter notebooks
 
 The data can be selected and filtered using views. These views are written in SQL and are executed in the database.
-As additional service, the RLI has gathered visualisation scripts in jupyter notebooks.
+As additional service, the RLI has gathered visualisation scripts in jupyter notebooks. To run them on your computer you have to create an according environment. We do that with anaconda (which you have to install). There are additional requirements to run the notebooks. Therefore you have to execute the following commands (only once - when you run them again you start with the "activate" command):
 
 ### Create conda environment
 
